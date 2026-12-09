@@ -116,7 +116,7 @@ function Home() {
             source={ShiftKey}
             title="Student Ambassador"
             company="ShiftKey Labs"
-            dateRange="Aug 2023 – present"
+            dateRange="Aug 2023 – Sep 2025"
           />
           <Experience
             source={NBS}
